@@ -86,11 +86,11 @@ These are aspirations rather than commitments. Priorities will depend on the nee
 
 ## Related Pages
 
-- [[Home](https://chatgpt.com/g/g-p-6ad29419a4e881919fd676067562832b-odelis/c/Home)](Home)
-- [[Architecture](https://chatgpt.com/g/g-p-6ad29419a4e881919fd676067562832b-odelis/c/Architecture)](Architecture)
-- [[Design System](https://chatgpt.com/g/g-p-6ad29419a4e881919fd676067562832b-odelis/c/Design-System)](Design-System)
-- [[Development Guide](https://chatgpt.com/g/g-p-6ad29419a4e881919fd676067562832b-odelis/c/Development-Guide)](Development-Guide)
-- [[Roadmap](https://chatgpt.com/g/g-p-6ad29419a4e881919fd676067562832b-odelis/c/Roadmap)](Roadmap)
+- [[Home](https://github.com/Odelis-app/odelis/wiki/Home)](Home)
+- [[Architecture](https://github.com/Odelis-app/odelis/wiki/Architecture)](Architecture)
+- [[Design System](https://github.com/Odelis-app/odelis/wiki/Design-System)](Design-System)
+- [[Development Guide](https://github.com/Odelis-app/odelis/wiki/Development-Guide)](Development-Guide)
+- [[Roadmap](https://github.com/Odelis-app/odelis/wiki/Roadmap)](Roadmap)
 
 ---
 
